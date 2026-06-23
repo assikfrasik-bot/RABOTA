@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Silk Way</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header>
+    <nav>
+        <a href="../index.html">The Silk Way</a>
+        <div class="nav-links">
+            <a href="../index.html">Главная</a>
+            <a href="../index.html#services">Услуги</a>
+            <a href="masters.html">Мастера</a>
+        </div>
+        
+        <div class="nav-auth-link"></div>
+        <button class="burger" aria-label="Меню">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+    <div class="mobile-menu">
+        <a href="../index.html">Главная</a>
+        <a href="../index.html#services">Услуги</a>
+        <a href="masters.html">Мастера</a>
+        <div class="nav-auth-link"></div>
+    </div>
+</header>
+<main>
+    <section id="masters">
+        <h1>Наши мастера</h1>
+        <p>Профессионалы своего дела — выберите своего</p>
+
+        <div id="masters-controls">
+    <input type="text" id="master-search" placeholder="Поиск по имени...">
+    <button id="filter-btn">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="6" x2="20" y2="6"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="11" y1="18" x2="13" y2="18"/></svg>
+        Фильтры
+        <span id="filter-badge" class="filter-badge">0</span>
+    </button>
+</div>
+
+        <div id="masters-grid"></div>
+    </section>
+</main>
+
+<footer>
+    <div>
+        <div><p>The Silk Way</p><p>Салон, где заканчивается обычное и начинается ваш стиль.</p></div>
+        <div>
+            <h3>Навигация</h3>
+            <a href="masters.html">Мастера</a>
+            <a href="../index.html#services">Услуги</a>
+            <a href="profile.html">Личный кабинет</a>
+            <a href="../index.html#contacts">Контакты</a>
+        </div>
+        <div>
+            <h3>Контакты</h3>
+            <a href="mailto:AssikFrasik@gmail.com">AssikFrasik@gmail.com</a>
+            <a href="tel:+77479391120">+7 (747) 939-11-20</a>
+            <p>Almaty, Kazakhstan</p>
+        </div>
+        <div><h3>Сеть</h3><a href="#">WhatsApp</a><a href="#">Instagram</a></div>
+    </div>
+    <p>© 2026 Наши. Все права защищены.</p>
+</footer>
+
+<div class="modal-overlay" id="filter-modal">
+    <div class="modal filter-modal-inner">
+        <button class="modal-close" id="filter-modal-close">✕</button>
+        <h2>Фильтры</h2>
+        <div class="acc-item">
+            <button class="acc-head">Пол <svg class="acc-arrow" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+            <div class="acc-body">
+                <label class="f-opt"><input type="radio" name="f-gender" value="all" checked> Все</label>
+                <label class="f-opt"><input type="radio" name="f-gender" value="female"> Женщины</label>
+                <label class="f-opt"><input type="radio" name="f-gender" value="male"> Мужчины</label>
+            </div>
+        </div>
+        <div class="acc-item">
+            <button class="acc-head">Опыт <svg class="acc-arrow" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+            <div class="acc-body">
+                <label class="f-opt"><input type="radio" name="f-sort" value="default" checked> По умолчанию</label>
+                <label class="f-opt"><input type="radio" name="f-sort" value="desc"> По убыванию</label>
+                <label class="f-opt"><input type="radio" name="f-sort" value="asc"> По возрастанию</label>
+            </div>
+        </div>
+        <div class="acc-item">
+            <button class="acc-head">Услуга <svg class="acc-arrow" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+            <div class="acc-body">
+                <label class="f-opt"><input type="radio" name="f-tag" value="all" checked> Все</label>
+                <label class="f-opt"><input type="radio" name="f-tag" value="Стрижка"> Стрижка</label>
+                <label class="f-opt"><input type="radio" name="f-tag" value="Окрашивание"> Окрашивание</label>
+                <label class="f-opt"><input type="radio" name="f-tag" value="Укладка"> Укладка</label>
+                <label class="f-opt"><input type="radio" name="f-tag" value="Моделирование"> Моделирование</label>
+                <label class="f-opt"><input type="radio" name="f-tag" value="Тонирование"> Тонирование</label>
+            </div>
+        </div>
+        <div class="filter-actions">
+            <button id="filter-reset">Сбросить</button>
+            <button id="filter-apply">Применить</button>
+        </div>
+    </div>
+</div>
+
+<div class="modal-overlay" id="modal">
+    <div class="modal">
+        <button class="modal-close" id="modal-close">✕</button>
+        <h2 id="modal-master-name">Записаться</h2>
+        <p>Вы будете перенаправлены на страницу онлайн-записи</p>
+        <a href="booking.html">Перейти к записи</a>
+    </div>
+</div>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

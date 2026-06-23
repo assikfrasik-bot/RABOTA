@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Silk Way</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header>
+    <nav>
+        <a href="../index.html">The Silk Way</a>
+        <div class="nav-links">
+            <a href="../index.html">Главная</a>
+            <a href="../index.html#services">Услуги</a>
+            <a href="masters.html">Мастера</a>
+        </div>
+        <div class="nav-auth-link"></div>
+        <button class="burger" aria-label="Меню">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+    <div class="mobile-menu">
+        <a href="../index.html">Главная</a>
+        <a href="../index.html#services">Услуги</a>
+        <a href="masters.html">Мастера</a>
+        <div class="nav-auth-link"></div>
+    </div>
+</header>
+<main>
+    <section id="booking">
+        <h1>Онлайн-запись</h1>
+        <p>Выберите услугу, мастера и удобное время</p>
+        <div id="steps">
+            <div class="step active">1. Услуга</div>
+            <div class="step">2. Мастер</div>
+            <div class="step">3. Дата и время</div>
+            <div class="step">4. Подтверждение</div>
+        </div>
+
+        <!-- ШАГ 1 -->
+        <div id="step-1" class="step-content">
+            <div class="step-box">
+                <h2>Выберите услугу</h2>
+                <div class="services-grid">
+        <label class="service-card"><input type="radio" name="service" value="1"><div class="card-content"><h3>Стрижка</h3><p>от 3 000 тг · 45 мин</p></div></label>
+        <label class="service-card"><input type="radio" name="service" value="2"><div class="card-content"><h3>Окрашивание</h3><p>от 12 000 тг · 2 часа</p></div></label>
+        <label class="service-card"><input type="radio" name="service" value="3"><div class="card-content"><h3>Борода</h3><p>от 2 500 тг · 30 мин</p></div></label>
+        <label class="service-card"><input type="radio" name="service" value="4"><div class="card-content"><h3>Стрижка + Борода</h3><p>от 5 000 тг · 1 час</p></div></label>
+    </div>
+            </div>
+            <div class="step-footer">
+                <p>Шаг 1 из 4</p>
+                <button class="btn-next">Далее</button>
+            </div>
+        </div>
+
+        <!-- ШАГ 2 -->
+        <div id="step-2" class="step-content" style="display:none">
+            <div class="step-box">
+                <h2>Выберите мастера</h2>
+                <div id="booking-masters" class="services-grid"></div>
+            </div>
+            <div class="step-footer">
+                <button class="btn-back">Назад</button>
+                <p>Шаг 2 из 4</p>
+                <button class="btn-next">Далее</button>
+            </div>
+        </div>
+
+        <!-- ШАГ 3 -->
+        <div id="step-3" class="step-content" style="display:none">
+            <div class="step-box">
+                <h2>Выберите дату и время</h2>
+                <div class="datetime-picker">
+                    <label>Дата</label>
+                    <input type="date" id="booking-date">
+                    <label>Время</label>
+                    <div id="booking-times" class="times-grid">
+                        <button class="time-slot" data-time="10:00">10:00</button>
+                        <button class="time-slot" data-time="11:00">11:00</button>
+                        <button class="time-slot" data-time="12:00">12:00</button>
+                        <button class="time-slot" data-time="13:00">13:00</button>
+                        <button class="time-slot" data-time="14:00">14:00</button>
+                        <button class="time-slot" data-time="15:00">15:00</button>
+                        <button class="time-slot" data-time="16:00">16:00</button>
+                        <button class="time-slot" data-time="17:00">17:00</button>
+                        <button class="time-slot" data-time="18:00">18:00</button>
+                        <button class="time-slot" data-time="19:00">19:00</button>
+                    </div>
+                </div>
+            </div>
+            <div class="step-footer">
+                <button class="btn-back">Назад</button>
+                <p>Шаг 3 из 4</p>
+                <button class="btn-next">Далее</button>
+            </div>
+        </div>
+
+        <!-- ШАГ 4 -->
+        <div id="step-4" class="step-content" style="display:none">
+            <div class="step-box">
+                <h2>Подтверждение записи</h2>
+                <div id="booking-summary">
+                    <p><span>Услуга:</span> <strong id="summary-service"></strong></p>
+                    <p><span>Мастер:</span> <strong id="summary-master"></strong></p>
+                    <p><span>Дата:</span> <strong id="summary-date"></strong></p>
+                    <p><span>Время:</span> <strong id="summary-time"></strong></p>
+                </div>
+            </div>
+            <div class="step-footer">
+                <button class="btn-back">Назад</button>
+                <p>Шаг 4 из 4</p>
+                <button id="btn-confirm">Записаться</button>
+            </div>
+        </div>
+
+    </section>
+</main>
+<footer><p>© 2026 Наши. Все права защищены.</p></footer>
+<script src="../js/main.js"></script>
+</body>
+</html>

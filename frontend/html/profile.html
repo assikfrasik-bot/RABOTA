@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Silk Way</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header>
+    <nav>
+        <a href="../index.html">The Silk Way</a>
+        <div class="nav-links">
+            <a href="../index.html">Главная</a>
+            <a href="../index.html#services">Услуги</a>
+            <a href="masters.html">Мастера</a>
+        </div>
+        
+        <div class="nav-auth-link"></div>
+        <button class="burger" aria-label="Меню">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+    <div class="mobile-menu">
+        <a href="../index.html">Главная</a>
+        <a href="../index.html#services">Услуги</a>
+        <a href="masters.html">Мастера</a>
+        <div class="nav-auth-link"></div>
+    </div>
+</header>
+<main>
+    <section id="profile">
+        <div id="profile-header">
+            <img src="../img/user-avatar.jpg" alt="Алерова Юлия Сергеевна">
+            <h1>Алерова Юлия Сергеевна</h1>
+        </div>
+        <div id="profile-body">
+            <div>
+                <div id="user-info">
+                    <button id="admin-toggle" onclick="toggleAdmin()">Aдминистратор</button>
+                    <h2>Личные данные</h2>
+                    <p>Телефон:</p>
+                    <p>+7 (999) 123 456</p>
+                    <button>Редактировать профиль 📝</button>
+                </div>
+                <div id="bonuses">
+                    <h2>Ваши бонусы:</h2>
+                    <p>0 Баллов</p>
+                </div>
+            </div>
+            <div id="appointments">
+                <h2>Мои записи</h2>
+                <div>
+                    <div><h3>Стрижка</h3><p>Анна Иванова · 7 мая 2026, 12:00</p></div>
+                    <div><button>Перенести запись</button><span>Активна</span></div>
+                </div>
+                <div>
+                    <div><h3>Окрашивание</h3><p>Дарья Попова · 20 апреля 2026, 14:00</p></div>
+                    <div><button>Повторить запись</button><button>Оставить отзыв</button></div>
+                </div>
+                <div>
+                    <div><h3>Окрашивание</h3><p>Аракадий Паромен · 10 Марта 2026, 14:00</p></div>
+                    <div><button>Повторить запись</button><button>Оставить отзыв</button></div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+<footer>
+    <div>
+        <div><p>The Silk Way</p><p>Салон, где заканчивается обычное и начинается ваш стиль.</p></div>
+        <div><h3>Навигация</h3><a href="masters.html">Мастера</a><a href="../index.html#services">Услуги</a><a href="profile.html">Личный кабинет</a><a href="../index.html#contacts">Контакты</a></div>
+        <div><h3>Контакты</h3><a href="mailto:AssikFrasik@gmail.com">AssikFrasik@gmail.com</a><a href="tel:+77479391120">+7 (747) 939-11-20</a><p>Almaty, Kazakhstan</p></div>
+        <div><h3>Сеть</h3><a href="#">WhatsApp</a><a href="#">Instagram</a></div>
+    </div>
+    <p>© 2026 Наши. Все права защищены.</p>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>
